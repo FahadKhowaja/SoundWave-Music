@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover quality musical instruments and audio equipment at SoundWave Music.">
+    <title>SoundWave Music | Find Your Sound</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">♪</span> SoundWave Music
+            </a>
+
+            <nav aria-label="Main navigation">
+                <a href="index.html" class="active" aria-current="page">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="shop.html" class="cart-link">
+                    Cart <span class="cart-count">0</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-grid">
+
+                <div class="hero-copy">
+                    <p class="eyebrow">WELCOME TO SOUNDWAVE MUSIC</p>
+
+                    <h1>Find the sound that moves you.</h1>
+
+                    <p>
+                        Explore quality musical instruments and audio equipment.
+                        Whether you are a beginner or a music enthusiast,
+                        your next sound starts here.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="shop.html" class="btn btn-primary">Explore Shop</a>
+                        <a href="about.html" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrap">
+                    <img src="images/hero-music.jpg"
+                         alt="Musical equipment in a recording studio">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">OUR COLLECTION</p>
+                    <h2>Featured Products</h2>
+                    <p>Explore some of our popular music products.</p>
+                </div>
+
+                <div class="product-grid">
+
+                    <article class="product-card"
+                             data-product-card
+                             data-name="Studio Headphones">
+
+                        <img src="images/product-headphones.jpg"
+                             alt="Studio headphones">
+
+                        <div class="product-info">
+                            <p class="product-category">Audio Equipment</p>
+                            <h3>Studio Headphones</h3>
+                            <p class="product-description">
+                                Enjoy clear and detailed sound for your music.
+                            </p>
+
+                            <div class="product-bottom">
+                                <span class="price">$89.99</span>
+                                <button class="btn btn-small add-to-cart" type="button">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                             data-product-card
+                             data-name="Acoustic Guitar">
+
+                        <img src="images/product-guitar.jpg"
+                             alt="Acoustic guitar">
+
+                        <div class="product-info">
+                            <p class="product-category">Instruments</p>
+                            <h3>Acoustic Guitar</h3>
+                            <p class="product-description">
+                                A great instrument for learning and performing.
+                            </p>
+
+                            <div class="product-bottom">
+                                <span class="price">$249.00</span>
+                                <button class="btn btn-small add-to-cart" type="button">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card"
+                             data-product-card
+                             data-name="Digital Keyboard">
+
+                        <img src="images/product-keyboard.jpg"
+                             alt="Digital music keyboard">
+
+                        <div class="product-info">
+                            <p class="product-category">Instruments</p>
+                            <h3>Digital Keyboard</h3>
+                            <p class="product-description">
+                                Create melodies and explore your creativity.
+                            </p>
+
+                            <div class="product-bottom">
+                                <span class="price">$199.00</span>
+                                <button class="btn btn-small add-to-cart" type="button">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="center-button">
+                    <a href="shop.html" class="btn btn-dark">View All Products</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Audio Player -->
+        <section class="section audio-section">
+            <div class="container">
+                <div class="audio-panel">
+
+                    <div>
+                        <p class="eyebrow">TAKE A LISTEN</p>
+                        <h2>Enjoy the Sound of Music</h2>
+                        <p>
+                            Listen to a sample music track while exploring
+                            SoundWave Music.
+                        </p>
+                    </div>
+
+                    <div class="audio-player">
+                        <audio controls preload="auto" src="audio/preview-track.mp3">
+                            Your browser does not support the audio player.
+                        </audio>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>© 2026 SoundWave Music. All rights reserved.</p>
+            <p>Discover your sound. Enjoy your music.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
